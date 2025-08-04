@@ -1,0 +1,43 @@
+{
+    "name": "docshaala.could.api",
+    "version": "1.0.0",
+    "description": "Docshaala Backend API",
+    "main": "server.js",
+    "scripts": {
+      "start": "NODE_ENV=production node server",
+      "dev": "nodemon server",
+      "swagger-autogen": "node ./config/swagger.js"
+    },
+    "repository": {
+      "type": "git",
+      "url": "git+https://peddikishore7@bitbucket.org/peddikishore7/docshaala.could.api.git"
+    },
+    "author": "Kishore Peddi",
+    "license": "ISC",
+    "homepage": "https://bitbucket.org/peddikishore7/docshaala.could.api#readme",
+    "dependencies": {
+      "bcryptjs": "^2.4.3",
+      "cookie-parser": "^1.4.5",
+      "cors": "^2.8.5",
+      "dotenv": "^8.2.0",
+      "express": "^4.19.2",
+      "express-fileupload": "^1.2.1",
+      "express-mongo-sanitize": "^2.0.2",
+      "express-rate-limit": "^5.2.6",
+      "helmet": "^4.5.0",
+      "hpp": "^0.2.3",
+      "jsonwebtoken": "^8.5.1",
+      "mongoose": "^5.12.3",
+      "morgan": "^1.10.0",
+      "node-cron": "^3.0.0",
+      "nodemailer": "^6.6.0",
+      "slugify": "^1.5.0",
+      "swagger-autogen": "^2.23.7",
+      "swagger-jsdoc": "^6.2.8",
+      "swagger-ui-express": "^5.0.0"
+    },
+    "devDependencies": {
+      "nodemon": "^2.0.7"
+    }
+  }
+  
